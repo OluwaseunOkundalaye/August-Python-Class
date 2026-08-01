@@ -32,3 +32,47 @@ The primary objectives of this analysis are:
 ### Data Source
 The dataset for this project is sourced from Maven [Analytics website](https://app.mavenanalytics.io/datasets?search=pizza) designed specifically for practice purposes. It is presented in an Excel file with four tables (Order Details, Orders, Pizza Types, and Pizzas) comprising 48,620, 21,350, 32, and 96 rows respectively, and 4, 3, 4, and 4 columns respectively. The dataset includes key attributes essential for a comprehensive analysis, such as:
 
+![](https://github.com/OluwaseunOkundalaye/August-Python-Class/blob/main/Number%20of%20Customers%20Per%20Day.png)
+
+```
+Average Quantity=(Sum of Quantities)/(Count of Quantities)=  49,574/48,620=1
+```
+
+``` SQL
+UPDATE 
+	Financial_Consumer_Complaints
+SET 
+	Timely_Response = 'In progress'
+WHERE
+	Timely_Response IS NULL
+```
+
+| Student Name | Student Score |
+|------------|------------|
+| Seun | 78 |
+| Tope | 55 |
+| Ayo | 77 |
+
+| Month_Name | Total No of Complaints |
+|------------|------------------------|
+| January    | 4883                   |
+| February   | 4602                   |
+| March      | 5335                   |
+| April      | 5386                   |
+| May        | 5608                   |
+| June       | 5575                   |
+| July       | 6474                   |
+| August     | 5684                   |
+| September  | 4765                   |
+| October    | 4902                   |
+| November   | 4626                   |
+| December   | 4676                   |
+
+``` Python
+#Orders by Day of Week
+sns.countplot(x='day_of_week', data=df,
+              order=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'])
+plt.title('Orders by Day of Week')
+plt.xticks(rotation=45)
+plt.show()
+```
